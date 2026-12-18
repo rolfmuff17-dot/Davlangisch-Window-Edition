@@ -6,6 +6,26 @@
         <description>Die neuesten Updates für den Davlanggisch Wörterbuch- &amp; Übersetzer-Client auf Windows (Windows 10 / 11 Edition).</description>
         <language>de</language>
         <item>
+            <title>Davlanggisch Version 1.9.0</title>
+            <description><![CDATA[
+                <h2>Neuheiten &amp; Verbesserungen in Davlanggisch 1.9.0 (Build 24):</h2>
+                <ul>
+                    <li><strong>Geräteübergreifende Cloud-Synchronisation (Übersetzungs- &amp; Kaya KI-Verlauf):</strong> Wenn du angemeldet bist, werden dein Übersetzungsverlauf, deine Favoriten und dein Kaya KI-Chatverlauf automatisch über Supabase auf all deinen Geräten (macOS, Windows, Android &amp; Website) synchronisiert. Ohne Anmeldung bleibt alles rein lokal gespeichert.</li>
+                    <li><strong>Direkte App-Anmeldung ohne Website-Umleitung &amp; korrigierter Google-Login:</strong> Der fehlerhafte Supabase API-Schlüssel wurde korrigiert, der alte lokale Anmelde-Workaround entfernt und der OAuth-Rücksprung direkt auf die App umgestellt.</li>
+                    <li><strong>Aufgeräumte Bild-, Dokumenten- &amp; Website-Übersetzung:</strong> Technische Hintergrundmeldungen (Disk-Streaming, Batch-Status, Cache-Cleanup, Sandbox- &amp; OCR-Hinweise) werden nun nicht mehr angezeigt – das System erledigt alles automatisch und unsichtbar im Hintergrund.</li>
+                </ul>
+            ]]></description>
+            <pubDate>Fri, 18 Dec 2026 17:45:00 +0100</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>12.0</sparkle:minimumSystemVersion>
+            <enclosure
+                url="https://github.com/rolfmuff17-dot/Davlangisch-Window-Edition/releases/download/v1.9.0/Davlanggisch-1.9.0.exe"
+                length="8951808"
+                type="application/octet-stream"
+                sparkle:edSignature="HPV3yZ29Kpm4n2YyGAB5QqwKCeXPMJ/DOWCPLGoBCyvbsoQ5vo2aBwDUVQE2qpwMP89NRJ1C1tZoAQbF5bigBA==" />
+        </item>
+        <item>
             <title>Davlanggisch Version 1.8.0</title>
             <description><![CDATA[
                 <h2>Neuheiten &amp; Verbesserungen in Davlanggisch 1.8.0 (Build 22):</h2>
